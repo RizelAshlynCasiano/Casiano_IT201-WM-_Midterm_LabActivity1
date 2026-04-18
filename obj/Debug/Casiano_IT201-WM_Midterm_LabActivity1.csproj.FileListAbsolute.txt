@@ -1,0 +1,3 @@
+C:\Users\Asus\Desktop\Casiano Code\INTEG\LABACT1\obj\Debug\Casiano_IT201-WM_Midterm_LabActivity1.csproj.AssemblyReference.cache
+C:\Users\Asus\Desktop\Casiano Code\INTEG\LABACT1\obj\Debug\Casiano_IT201WM_Midterm_LabActivity1.Form1.resources
+C:\Users\Asus\Desktop\Casiano Code\INTEG\LABACT1\obj\Debug\Casiano_IT201-WM_Midterm_LabActivity1.csproj.GenerateResource.cache
